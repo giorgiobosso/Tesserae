@@ -15,6 +15,36 @@
 		"gridsize" : [ 15.0, 15.0 ],
 		"boxes" : [ 			{
 				"box" : 				{
+					"id" : "obj-4",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 68.0, 161.0, 29.5, 22.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 91.517032656818628, 257.0, 18.0, 22.0 ],
+					"text" : "1",
+					"textjustification" : 1
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-2",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 68.0, 132.0, 29.5, 22.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 11.632043275982141, 257.0, 18.0, 22.0 ],
+					"text" : "0",
+					"textjustification" : 1
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"fontname" : "Ableton Sans",
 					"fontsize" : 9.5,
 					"id" : "obj-17",
@@ -597,7 +627,7 @@
 				"box" : 				{
 					"comment" : "client",
 					"id" : "obj-31",
-					"index" : 0,
+					"index" : 4,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -610,7 +640,7 @@
 				"box" : 				{
 					"comment" : "storage",
 					"id" : "obj-21",
-					"index" : 0,
+					"index" : 5,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -683,7 +713,7 @@
 				"box" : 				{
 					"comment" : "to pattrstorage",
 					"id" : "obj-28",
-					"index" : 0,
+					"index" : 1,
 					"maxclass" : "outlet",
 					"numinlets" : 1,
 					"numoutlets" : 0,
@@ -695,7 +725,7 @@
 				"box" : 				{
 					"comment" : "interpolation",
 					"id" : "obj-24",
-					"index" : 0,
+					"index" : 1,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -708,7 +738,7 @@
 				"box" : 				{
 					"comment" : "preset 2",
 					"id" : "obj-23",
-					"index" : 0,
+					"index" : 3,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -721,7 +751,7 @@
 				"box" : 				{
 					"comment" : "preset 1",
 					"id" : "obj-22",
-					"index" : 0,
+					"index" : 2,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -850,6 +880,13 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-71", 0 ],
+					"source" : [ "obj-2", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-27", 0 ],
 					"source" : [ "obj-21", 0 ]
 				}
@@ -922,6 +959,13 @@
 				"patchline" : 				{
 					"destination" : [ "obj-28", 0 ],
 					"source" : [ "obj-37", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-71", 0 ],
+					"source" : [ "obj-4", 0 ]
 				}
 
 			}
@@ -1061,26 +1105,7 @@
 
 			}
  ],
-		"originid" : "pat-249",
-		"parameters" : 		{
-			"obj-5" : [ "Preset-1", "Preset-1", 0 ],
-			"obj-6" : [ "Preset-2", "Preset-2", 0 ],
-			"obj-67" : [ "Index", "Index", 0 ],
-			"obj-71" : [ "Interpolation", "Interpolation", 0 ],
-			"parameterbanks" : 			{
-				"0" : 				{
-					"index" : 0,
-					"name" : "",
-					"parameters" : [ "-", "-", "-", "-", "-", "-", "-", "-" ]
-				}
-
-			}
-,
-			"inherited_shortname" : 1
-		}
-,
-		"dependency_cache" : [  ],
-		"autosave" : 0,
+		"originid" : "pat-70826",
 		"styles" : [ 			{
 				"name" : "AtoV",
 				"default" : 				{

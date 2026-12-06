@@ -4,7 +4,7 @@
 		"appversion" : 		{
 			"major" : 9,
 			"minor" : 0,
-			"revision" : 4,
+			"revision" : 5,
 			"architecture" : "x64",
 			"modernui" : 1
 		}
@@ -14,6 +14,19 @@
 		"openinpresentation" : 1,
 		"gridsize" : [ 15.0, 15.0 ],
 		"boxes" : [ 			{
+				"box" : 				{
+					"comment" : "setenv",
+					"id" : "obj-15",
+					"index" : 6,
+					"maxclass" : "inlet",
+					"numinlets" : 0,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 638.0, 21.0, 30.0, 30.0 ]
+				}
+
+			}
+, 			{
 				"box" : 				{
 					"id" : "obj-24",
 					"maxclass" : "newobj",
@@ -41,7 +54,7 @@
 				"box" : 				{
 					"comment" : "env-values",
 					"id" : "obj-13",
-					"index" : 0,
+					"index" : 2,
 					"maxclass" : "outlet",
 					"numinlets" : 1,
 					"numoutlets" : 0,
@@ -65,7 +78,7 @@
 				"box" : 				{
 					"comment" : "retrigger",
 					"id" : "obj-40",
-					"index" : 0,
+					"index" : 2,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -251,7 +264,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 186.679832845926285, 286.0, 74.0, 35.0 ],
-					"text" : "0, 100 1000."
+					"text" : "0, 100 30000."
 				}
 
 			}
@@ -360,11 +373,10 @@
 							"parameter_exponent" : 4.0,
 							"parameter_initial" : [ 1000 ],
 							"parameter_initial_enable" : 1,
-							"parameter_longname" : "Duration",
+							"parameter_longname" : "Duration[1]",
 							"parameter_mmax" : 60000.0,
 							"parameter_mmin" : 50.0,
 							"parameter_modmode" : 3,
-							"parameter_osc_name" : "<default>",
 							"parameter_shortname" : "Duration",
 							"parameter_type" : 0,
 							"parameter_unitstyle" : 2
@@ -585,7 +597,7 @@
 					"outlettype" : [ "", "", "", "" ],
 					"patching_rect" : [ 138.0, 585.222564280033112, 56.0, 22.0 ],
 					"restore" : 					{
-						"Duration" : [ 1000.0 ],
+						"Duration" : [ 30000.0 ],
 						"Env-Type" : [ 0 ],
 						"EnvFunction" : [ 100.0, 0.0, 1.0, 0.0, 0.0, 0, 0.0, 10.0, 1.0, 0, -0.8, 100.0, 0.0, 0, -0.5, "curve" ],
 						"Re-Trigger" : [ 0 ]
@@ -620,7 +632,7 @@
 						"appversion" : 						{
 							"major" : 9,
 							"minor" : 0,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -804,14 +816,10 @@
 
 							}
  ],
-						"originid" : "pat-10032"
+						"originid" : "pat-310"
 					}
 ,
 					"patching_rect" : [ 475.5, 209.0, 61.0, 22.0 ],
-					"saved_object_attributes" : 					{
-						"globalpatchername" : ""
-					}
-,
 					"text" : "p sel-func"
 				}
 
@@ -860,7 +868,7 @@
 				"box" : 				{
 					"comment" : "L-R",
 					"id" : "obj-11",
-					"index" : 0,
+					"index" : 1,
 					"maxclass" : "outlet",
 					"numinlets" : 1,
 					"numoutlets" : 0,
@@ -884,11 +892,11 @@
 				"box" : 				{
 					"comment" : "L-R",
 					"id" : "obj-68",
-					"index" : 0,
+					"index" : 1,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
-					"outlettype" : [ "" ],
+					"outlettype" : [ "multichannelsignal" ],
 					"patching_rect" : [ 42.0, 25.0, 30.0, 30.0 ]
 				}
 
@@ -911,7 +919,7 @@
 				"box" : 				{
 					"comment" : "envtype",
 					"id" : "obj-46",
-					"index" : 0,
+					"index" : 5,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -924,7 +932,7 @@
 				"box" : 				{
 					"comment" : "duration",
 					"id" : "obj-38",
-					"index" : 0,
+					"index" : 4,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -937,7 +945,7 @@
 				"box" : 				{
 					"comment" : "trigger",
 					"id" : "obj-37",
-					"index" : 0,
+					"index" : 3,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -988,6 +996,13 @@
 				"patchline" : 				{
 					"destination" : [ "obj-67", 1 ],
 					"source" : [ "obj-14", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-28", 0 ],
+					"source" : [ "obj-15", 0 ]
 				}
 
 			}
@@ -1299,23 +1314,7 @@
 
 			}
  ],
-		"originid" : "pat-10030",
-		"parameters" : 		{
-			"obj-30" : [ "Duration", "Duration", 0 ],
-			"parameterbanks" : 			{
-				"0" : 				{
-					"index" : 0,
-					"name" : "",
-					"parameters" : [ "-", "-", "-", "-", "-", "-", "-", "-" ]
-				}
-
-			}
-,
-			"inherited_shortname" : 1
-		}
-,
-		"dependency_cache" : [  ],
-		"autosave" : 0
+		"originid" : "pat-308"
 	}
 
 }

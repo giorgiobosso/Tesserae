@@ -4,13 +4,13 @@
 		"appversion" : 		{
 			"major" : 9,
 			"minor" : 0,
-			"revision" : 4,
+			"revision" : 5,
 			"architecture" : "x64",
 			"modernui" : 1
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 194.0, 99.0, 824.0, 764.0 ],
+		"rect" : [ 100.0, 99.0, 824.0, 764.0 ],
 		"gridsize" : [ 15.0, 15.0 ],
 		"boxes" : [ 			{
 				"box" : 				{
@@ -19,7 +19,7 @@
 					"numinlets" : 6,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 271.38513195514679, 493.0, 103.0, 22.0 ],
+					"patching_rect" : [ 272.0, 623.0, 103.0, 22.0 ],
 					"text" : "scale 0 128 128 0"
 				}
 
@@ -32,7 +32,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 271.38513195514679, 538.0, 20.0, 140.0 ]
+					"patching_rect" : [ 272.0, 651.0, 20.0, 140.0 ]
 				}
 
 			}
@@ -44,7 +44,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 229.0, 538.0, 20.0, 140.0 ]
+					"patching_rect" : [ 230.0, 651.0, 20.0, 140.0 ]
 				}
 
 			}
@@ -56,7 +56,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 259.508105564117443, 163.0, 20.0, 140.0 ]
+					"patching_rect" : [ 260.0, 135.0, 20.0, 140.0 ]
 				}
 
 			}
@@ -67,7 +67,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 297.0, 222.0, 73.0, 22.0 ],
+					"patching_rect" : [ 298.0, 194.0, 73.0, 22.0 ],
 					"text" : "random 128"
 				}
 
@@ -79,7 +79,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 297.0, 164.0, 70.0, 22.0 ],
+					"patching_rect" : [ 298.0, 136.0, 70.0, 22.0 ],
 					"text" : "loadmess 1"
 				}
 
@@ -91,7 +91,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "bang" ],
-					"patching_rect" : [ 297.0, 192.0, 63.0, 22.0 ],
+					"patching_rect" : [ 298.0, 164.0, 63.0, 22.0 ],
 					"text" : "metro 500"
 				}
 
@@ -127,7 +127,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 385.0, 330.0, 150.0, 60.0 ],
+					"patching_rect" : [ 536.0, 297.0, 150.0, 60.0 ],
 					"text" : "Each parameter represents a connection between an input (rows) and an output (columns)"
 				}
 
@@ -139,7 +139,7 @@
 					"maxclass" : "live.line",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 314.0, 356.0, 75.0, 34.0 ]
+					"patching_rect" : [ 459.0, 333.0, 75.0, 34.0 ]
 				}
 
 			}
@@ -149,7 +149,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 62.0, 385.0, 150.0, 20.0 ],
+					"patching_rect" : [ 63.0, 362.0, 150.0, 20.0 ],
 					"text" : "Reset all connections"
 				}
 
@@ -161,7 +161,7 @@
 					"maxclass" : "live.line",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 166.0, 356.0, 75.0, 34.0 ]
+					"patching_rect" : [ 167.0, 333.0, 75.0, 34.0 ]
 				}
 
 			}
@@ -214,11 +214,11 @@
 					"lockedsize" : 0,
 					"maxclass" : "bpatcher",
 					"name" : "te.matrixdata.maxpat",
-					"numinlets" : 6,
-					"numoutlets" : 4,
+					"numinlets" : 18,
+					"numoutlets" : 16,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "", "", "" ],
-					"patching_rect" : [ 229.0, 327.0, 95.270263910293579, 111.378371477127075 ],
+					"outlettype" : [ "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "" ],
+					"patching_rect" : [ 229.87552148103714, 302.904568016529083, 287.551870733499527, 305.394194602966309 ],
 					"varname" : "te.matrixdata",
 					"viewvisibility" : 1
 				}
@@ -276,7 +276,7 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-25", 2 ],
+					"destination" : [ "obj-25", 1 ],
 					"source" : [ "obj-35", 0 ]
 				}
 
@@ -289,7 +289,7 @@
 
 			}
  ],
-		"originid" : "pat-158",
+		"originid" : "pat-3448",
 		"dependency_cache" : [ 			{
 				"name" : "te.matrixdata.maxpat",
 				"bootpath" : "~/Documents/Max 9/Packages/Tesserae/patchers",

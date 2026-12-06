@@ -24,7 +24,7 @@
 					"lockedsize" : 0,
 					"maxclass" : "bpatcher",
 					"name" : "te.envelope.maxpat",
-					"numinlets" : 5,
+					"numinlets" : 6,
 					"numoutlets" : 2,
 					"offset" : [ 0.0, 0.0 ],
 					"outlettype" : [ "multichannelsignal", "" ],
@@ -46,7 +46,7 @@
 					"lockedsize" : 0,
 					"maxclass" : "bpatcher",
 					"name" : "te.envelope.maxpat",
-					"numinlets" : 5,
+					"numinlets" : 6,
 					"numoutlets" : 2,
 					"offset" : [ 0.0, 0.0 ],
 					"outlettype" : [ "multichannelsignal", "" ],
@@ -555,7 +555,7 @@
 
 							}
  ],
-						"originid" : "pat-267"
+						"originid" : "pat-548"
 					}
 ,
 					"patching_rect" : [ 39.0, 383.0, 96.0, 22.0 ],
@@ -654,10 +654,10 @@
 					"lockedsize" : 0,
 					"maxclass" : "bpatcher",
 					"name" : "te.sequencer.maxpat",
-					"numinlets" : 10,
-					"numoutlets" : 3,
+					"numinlets" : 13,
+					"numoutlets" : 12,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "", "" ],
+					"outlettype" : [ "", "", "", "", "", "", "", "", "", "", "", "" ],
 					"patching_rect" : [ 380.0, 413.0, 334.098357170820236, 212.734220236539841 ],
 					"varname" : "te.sequencer[1]",
 					"viewvisibility" : 1
@@ -676,10 +676,10 @@
 					"lockedsize" : 0,
 					"maxclass" : "bpatcher",
 					"name" : "te.sequencer.maxpat",
-					"numinlets" : 10,
-					"numoutlets" : 3,
+					"numinlets" : 13,
+					"numoutlets" : 12,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "", "" ],
+					"outlettype" : [ "", "", "", "", "", "", "", "", "", "", "", "" ],
 					"patching_rect" : [ 39.0, 413.0, 334.098357170820236, 212.734220236539841 ],
 					"varname" : "te.sequencer",
 					"viewvisibility" : 1
@@ -944,7 +944,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-10", 3 ],
-					"source" : [ "obj-14", 1 ]
+					"source" : [ "obj-14", 6 ]
 				}
 
 			}
@@ -997,7 +997,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-3", 6 ],
-					"order" : 0,
+					"order" : 1,
 					"source" : [ "obj-2", 0 ]
 				}
 
@@ -1005,7 +1005,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-6", 6 ],
-					"order" : 1,
+					"order" : 0,
 					"source" : [ "obj-2", 0 ]
 				}
 
@@ -1021,7 +1021,7 @@
 				"patchline" : 				{
 					"destination" : [ "obj-9", 5 ],
 					"order" : 0,
-					"source" : [ "obj-28", 1 ]
+					"source" : [ "obj-28", 6 ]
 				}
 
 			}
@@ -1029,7 +1029,7 @@
 				"patchline" : 				{
 					"destination" : [ "obj-9", 3 ],
 					"order" : 1,
-					"source" : [ "obj-28", 1 ]
+					"source" : [ "obj-28", 6 ]
 				}
 
 			}
@@ -1143,7 +1143,7 @@
 
 			}
  ],
-		"originid" : "pat-255",
+		"originid" : "pat-536",
 		"parameters" : 		{
 			"obj-10::obj-13::obj-1" : [ "mc.live.gain~[3]", "mc.live.gain~", 0 ],
 			"obj-10::obj-13::obj-2" : [ "mc.live.gain~[2]", "mc.live.gain~", 0 ],
@@ -1168,9 +1168,9 @@
 			"obj-15::obj-50" : [ "Type-1", "Type-1", 0 ],
 			"obj-15::obj-55" : [ "Type-2", "Type-2", 0 ],
 			"obj-17::obj-30" : [ "Duration[3]", "Duration", 0 ],
+			"obj-23::obj-5" : [ "Preset-1", "Preset-1", 0 ],
+			"obj-23::obj-6" : [ "Preset-2", "Preset-2", 0 ],
 			"obj-23::obj-67" : [ "Index", "Index", 0 ],
-			"obj-23::obj-68" : [ "Preset-1", "Preset-1", 0 ],
-			"obj-23::obj-70" : [ "Preset-2", "Preset-2", 0 ],
 			"obj-23::obj-71" : [ "Interpolation", "Interpolation", 0 ],
 			"obj-28::obj-128" : [ "Glide", "Glide", 0 ],
 			"obj-28::obj-130" : [ "Add", "Add", 0 ],

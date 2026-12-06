@@ -46,11 +46,11 @@
 					"lockedsize" : 0,
 					"maxclass" : "bpatcher",
 					"name" : "te.matrixdata.maxpat",
-					"numinlets" : 6,
-					"numoutlets" : 4,
+					"numinlets" : 18,
+					"numoutlets" : 16,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "", "", "" ],
-					"patching_rect" : [ 428.0, 371.0, 95.270263910293579, 111.378371477127075 ],
+					"outlettype" : [ "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "" ],
+					"patching_rect" : [ 428.16901969909668, 371.126765429973602, 288.028172791004181, 301.646990239620209 ],
 					"varname" : "te.matrixdata",
 					"viewvisibility" : 1
 				}
@@ -72,7 +72,7 @@
 					"numoutlets" : 16,
 					"offset" : [ 0.0, 0.0 ],
 					"outlettype" : [ "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal", "multichannelsignal" ],
-					"patching_rect" : [ 533.0, 371.0, 286.153873443603516, 301.773755669593811 ],
+					"patching_rect" : [ 720.652160167694092, 371.063382714986801, 286.153873443603516, 301.773755669593811 ],
 					"varname" : "te.matrixsignal",
 					"viewvisibility" : 1
 				}
@@ -177,10 +177,10 @@
 					"lockedsize" : 0,
 					"maxclass" : "bpatcher",
 					"name" : "te.sequencer.maxpat",
-					"numinlets" : 10,
-					"numoutlets" : 3,
+					"numinlets" : 14,
+					"numoutlets" : 8,
 					"offset" : [ 0.0, 0.0 ],
-					"outlettype" : [ "", "", "" ],
+					"outlettype" : [ "", "", "", "", "", "", "", "" ],
 					"patching_rect" : [ 380.0, 1042.0, 334.098357170820236, 212.734220236539841 ],
 					"varname" : "te.sequencer",
 					"viewvisibility" : 1
@@ -419,7 +419,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 0,
 					"offset" : [ 0.0, 0.0 ],
-					"patching_rect" : [ 1438.0, 369.0, 207.070739448070526, 117.994974911212921 ],
+					"patching_rect" : [ 1624.999969005584717, 368.889469712972641, 207.070739448070526, 117.994974911212921 ],
 					"viewvisibility" : 1
 				}
 
@@ -440,7 +440,7 @@
 					"numoutlets" : 1,
 					"offset" : [ 0.0, 0.0 ],
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 937.0, 369.0, 492.268013656139374, 193.876277685165405 ],
+					"patching_rect" : [ 1124.999978542327881, 368.889469712972641, 492.268013656139374, 193.876277685165405 ],
 					"varname" : "te.midiseq",
 					"viewvisibility" : 1
 				}
@@ -462,7 +462,7 @@
 					"numoutlets" : 2,
 					"offset" : [ 0.0, 0.0 ],
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 825.0, 368.0, 103.512390956282616, 133.057843863964081 ],
+					"patching_rect" : [ 1011.956502437591553, 366.715556710958481, 103.512390956282616, 133.057843863964081 ],
 					"viewvisibility" : 1
 				}
 
@@ -589,7 +589,7 @@
 					"lockedsize" : 0,
 					"maxclass" : "bpatcher",
 					"name" : "te.buffer.maxpat",
-					"numinlets" : 6,
+					"numinlets" : 7,
 					"numoutlets" : 1,
 					"offset" : [ 0.0, 0.0 ],
 					"outlettype" : [ "" ],
@@ -667,7 +667,7 @@
 			}
  ],
 		"lines" : [  ],
-		"originid" : "pat-10003",
+		"originid" : "pat-838",
 		"parameters" : 		{
 			"obj-11::obj-2" : [ "Pitch[1]", "Pitch", 0 ],
 			"obj-12::obj-100" : [ "View", "View", 0 ],
@@ -715,9 +715,9 @@
 			"obj-1::obj-50" : [ "Type-1", "Type-1", 0 ],
 			"obj-1::obj-55" : [ "Type-2", "Type-2", 0 ],
 			"obj-20::obj-30" : [ "Duration[3]", "Duration", 0 ],
+			"obj-21::obj-5" : [ "Preset-1", "Preset-1", 0 ],
+			"obj-21::obj-6" : [ "Preset-2", "Preset-2", 0 ],
 			"obj-21::obj-67" : [ "Index", "Index", 0 ],
-			"obj-21::obj-68" : [ "Preset-1", "Preset-1", 0 ],
-			"obj-21::obj-70" : [ "Preset-2", "Preset-2", 0 ],
 			"obj-21::obj-71" : [ "Interpolation", "Interpolation", 0 ],
 			"obj-22::obj-8" : [ "Items", "Items", 0 ],
 			"obj-23::obj-4" : [ "NChans", "NChans", 0 ],
@@ -1395,13 +1395,6 @@
 				"bootpath" : "~/Documents/Max 9/Packages/Tesserae/code",
 				"patcherrelativepath" : "./code",
 				"type" : "JSON",
-				"implicit" : 1
-			}
-, 			{
-				"name" : "Pro-Q 3.maxsnap",
-				"bootpath" : "~/Documents/Max 9/Snapshots",
-				"patcherrelativepath" : "../../Snapshots",
-				"type" : "mx@s",
 				"implicit" : 1
 			}
 , 			{
